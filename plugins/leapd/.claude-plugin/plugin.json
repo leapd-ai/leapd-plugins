@@ -1,0 +1,32 @@
+{
+  "name": "leapd",
+  "displayName": "Leapd",
+  "version": "1.0.0",
+  "description": "Build and run a business from a conversation. Get business ideas, a logo, a website audit and a competitor search for free, then hand work to Jack, the AI co-founder that builds your site and finds customers. After adding, open the plugin's Connectors tab and sign in to Leapd.",
+  "author": {
+    "name": "Leapd",
+    "email": "hello@leapd.ai",
+    "url": "https://www.leapd.ai"
+  },
+  "homepage": "https://www.leapd.ai/mcp",
+  "repository": "https://github.com/leapd-ai/leapd-plugins",
+  "license": "MIT",
+  "icon": "./icon.png",
+  "documentationUrl": "https://www.leapd.ai/mcp",
+  "supportUrl": "https://www.leapd.ai/mcp",
+  "privacyPolicyUrl": "https://www.leapd.ai/privacy",
+  "termsOfServiceUrl": "https://www.leapd.ai/terms",
+  "keywords": [
+    "business",
+    "startup",
+    "ai-co-founder",
+    "website-builder",
+    "business-ideas",
+    "logo",
+    "website-audit",
+    "competitor-research",
+    "marketing",
+    "social-media",
+    "ads"
+  ]
+}

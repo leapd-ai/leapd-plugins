@@ -1,0 +1,17 @@
+{
+  "name": "leapd",
+  "description": "Leapd for Claude: build and run a business from a conversation.",
+  "version": "1.0.0",
+  "owner": {
+    "name": "Leapd",
+    "email": "hello@leapd.ai"
+  },
+  "plugins": [
+    {
+      "name": "leapd",
+      "source": "./plugins/leapd",
+      "description": "Build and run a business from a conversation. Free business ideas, a logo, a website audit and a competitor search, then hand work to Jack, the AI co-founder that builds your site and finds customers.",
+      "version": "1.0.0"
+    }
+  ]
+}
